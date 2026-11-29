@@ -1,0 +1,6 @@
+[
+  {"id": 1, "title": "Алгебра: многочлены", "category": "математика", "amount": 4, "completed": false},
+  {"id": 2, "title": "Python: циклы", "category": "программирование", "amount": 2, "completed": true},
+  {"id": 3, "title": "Английский: времена", "category": "языки", "amount": 3, "completed": true},
+  {"id": 4, "title": "Физика: кинематика", "category": "естественные науки", "amount": 5, "completed": false}
+]
